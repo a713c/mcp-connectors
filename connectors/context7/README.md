@@ -2,7 +2,7 @@
 
 Looks up current documentation for code libraries.
 
-**What it can reach:** Your question leaves your Mac for Upstash: the library name and the question are sent to Upstash's Context7 service. No key, no account, no local files.
+**What it can reach:** Your question leaves your Mac for Upstash: the library name and the question are sent to Upstash's Context7 service. Needs no key or account, and is built not to use your local files.
 
 **Version:** @upstash/context7-mcp 4.9.1 (npm, run with Node's npx), pinned. It is downloaded the first time it starts (with its own dependencies), so the first start can take a minute.
 

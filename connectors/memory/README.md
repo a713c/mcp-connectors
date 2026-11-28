@@ -2,7 +2,7 @@
 
 Remembers facts between chats.
 
-**What it can reach:** One file on your Mac (in Gauntlith's folder under Application Support), as plain text. No network.
+**What it can reach:** One file on your Mac (in Gauntlith's folder under Application Support), as plain text. Built to use no network.
 
 **Version:** @modelcontextprotocol/server-memory 2.2.2 (npm, run with Node's npx), pinned. It is downloaded the first time it starts (with its own dependencies), so the first start can take a minute.
 

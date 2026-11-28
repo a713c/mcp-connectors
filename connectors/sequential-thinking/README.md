@@ -2,7 +2,7 @@
 
 Helps the AI work through a problem step by step.
 
-**What it can reach:** Nothing: no files, no network.
+**What it can reach:** Built to need nothing: its tools don't use your files or the network.
 
 **Version:** @modelcontextprotocol/server-sequential-thinking 2.2.0 (npm, run with Node's npx), pinned. It is downloaded the first time it starts (with its own dependencies), so the first start can take a minute.
 

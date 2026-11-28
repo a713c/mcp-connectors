@@ -2,9 +2,9 @@
 
 Gives the current time and converts between time zones.
 
-**What it can reach:** Nothing: no files, no network.
+**What it can reach:** Built to need nothing: its tools don't use your files or the network.
 
-**Version:** mcp-server-time 2026.11.27 (PyPI, run with uv's uvx), pinned. It is downloaded the first time it starts (with its own dependencies), so the first start can take a minute.
+**Version:** mcp-server-time 2026.11.27 (PyPI, run with uv's uvx), pinned. It is downloaded the first time it starts (with its own dependencies; uv may also download a Python of its own if the Mac's is too old), so the first start can take a minute.
 
 **Made by:** Anthropic's MCP reference servers. Source: https://github.com/modelcontextprotocol/servers/tree/main/src/time
 
