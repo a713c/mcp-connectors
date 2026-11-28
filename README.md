@@ -11,8 +11,9 @@ Ready, version-pinned setup entries for well-known MCP servers, written by A713C
 | [Memory](connectors/memory) | Remembers facts between chats. | One file on your Mac (in Gauntlith's folder under Application Support), as plain text. |
 | [Filesystem](connectors/filesystem) | Reads, writes, moves and searches files. | Is given the folder you pick, and can read and change the files in it, hidden files such as .env included. |
 | [Git](connectors/git) | Reads history and diffs, and makes commits, branches and checkouts in one repository. | Is given the repository you pick, and can read it and change it (commit, reset, checkout). |
+| [DeepWiki](connectors/deepwiki) | Answers questions about public GitHub projects. | Runs on another company's server: what you ask is sent to mcp.deepwiki.com. |
 
-Node (for `npx`) or uv (for `uvx`) must be installed. Every server runs on your own Mac.
+Node (for `npx`) or uv (for `uvx`) must be installed for the ones that run on your Mac. DeepWiki runs on another company's server instead; Gauntlith reaches it through its own bridge on your Mac.
 
 This is what each server is built to do. Gauntlith can't limit it once it starts.
 
