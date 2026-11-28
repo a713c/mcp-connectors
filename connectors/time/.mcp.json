@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "time": {
+      "command": "uvx",
+      "args": [
+        "--no-build",
+        "mcp-server-time==2026.11.27"
+      ]
+    }
+  }
+}

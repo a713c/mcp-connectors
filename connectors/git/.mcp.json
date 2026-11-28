@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "git": {
+      "command": "uvx",
+      "args": [
+        "--no-build",
+        "mcp-server-git==2026.11.27",
+        "--repository",
+        "${folder:REPO}"
+      ]
+    }
+  }
+}

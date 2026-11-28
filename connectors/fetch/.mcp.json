@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "fetch": {
+      "command": "uvx",
+      "args": [
+        "--no-build",
+        "mcp-server-fetch==2026.11.27"
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2.4.1",
+        "${folder:FILES}"
+      ],
+      "env": {
+        "npm_config_ignore_scripts": "true"
+      }
+    }
+  }
+}

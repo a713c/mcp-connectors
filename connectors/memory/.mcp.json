@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory@2.2.2"
+      ],
+      "env": {
+        "npm_config_ignore_scripts": "true",
+        "MEMORY_FILE_PATH": "${CONNECTOR_DATA}/memory.jsonl"
+      }
+    }
+  }
+}
